@@ -1,0 +1,492 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Rahul",
+      "email": "candidate@gmail.com",
+      "password": "candidate123",
+      "role": "CANDIDATE",
+      "phone": "9876543210",
+      "location": "Bangalore",
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Redux",
+        "Tailwind CSS"
+      ],
+      "experience": 3,
+      "resume": "rahul-resume.pdf"
+    },
+    {
+      "id": "2",
+      "name": "HR Manager",
+      "email": "hr@gmail.com",
+      "password": "hr123",
+      "role": "HR",
+      "phone": "9876500000",
+      "location": "Bangalore"
+    },
+    {
+      "name": "Ravi",
+      "email": "ravi@gmail.com",
+      "password": "ravi123",
+      "role": "CANDIDATE",
+      "phone": "9999999999",
+      "location": "Hyderabad",
+      "skills": [
+        "React",
+        "TypeScript and JavaScript"
+      ],
+      "experience": 2,
+      "resume": "ravi-resume.pdf",
+      "id": "cV9vXD9"
+    }
+  ],
+  "jobs": [
+    {
+      "title": "React Developer",
+      "company": "ABC Technologies",
+      "location": "Bangalore",
+      "jobType": "Full Time",
+      "salaryMin": 600000,
+      "salaryMax": 1000000,
+      "description": "We are looking for a React Developer to join our frontend development team.",
+      "requirements": [
+        "2+ years of experience",
+        "Strong React knowledge",
+        "Good TypeScript knowledge"
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-18",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Java Full Stack Developer",
+      "company": "Tech Solutions",
+      "location": "Hyderabad",
+      "salaryMin": 800000,
+      "salaryMax": 1400000,
+      "jobType": "Full Time",
+      "description": "Looking for a Java Full Stack Developer with experience in Spring Boot and React.",
+      "requirements": [
+        "3+ years of experience",
+        "Spring Boot",
+        "React"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "React",
+        "SQL"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-11"
+    },
+    {
+      "id": "3",
+      "title": "UI Developer",
+      "company": "Creative Labs",
+      "location": "Chennai",
+      "salaryMin": 500000,
+      "salaryMax": 900000,
+      "jobType": "Full Time",
+      "description": "Looking for a UI Developer with strong HTML, CSS and JavaScript skills.",
+      "requirements": [
+        "2+ years experience",
+        "Strong CSS skills",
+        "JavaScript knowledge"
+      ],
+      "skills": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-12"
+    },
+    {
+      "id": "4",
+      "title": "Angular Developer",
+      "company": "Infosys",
+      "location": "Pune",
+      "salaryMin": 550000,
+      "salaryMax": 950000,
+      "jobType": "Full Time",
+      "description": "We are looking for an Angular Developer to build scalable enterprise web applications.",
+      "requirements": [
+        "2+ years of experience",
+        "Strong Angular knowledge",
+        "Good TypeScript knowledge"
+      ],
+      "skills": [
+        "Angular",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-09"
+    },
+    {
+      "id": "5",
+      "title": "Node.js Developer",
+      "company": "TCS",
+      "location": "Bangalore",
+      "salaryMin": 700000,
+      "salaryMax": 1200000,
+      "jobType": "Full Time",
+      "description": "Seeking a Node.js Developer to develop and maintain scalable backend services.",
+      "requirements": [
+        "2+ years of Node.js experience",
+        "REST API knowledge",
+        "Good JavaScript knowledge"
+      ],
+      "skills": [
+        "Node.js",
+        "Express.js",
+        "JavaScript",
+        "MongoDB",
+        "REST API"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-08"
+    },
+    {
+      "id": "6",
+      "title": "Python Developer",
+      "company": "Wipro",
+      "location": "Hyderabad",
+      "salaryMin": 650000,
+      "salaryMax": 1100000,
+      "jobType": "Full Time",
+      "description": "We are looking for a Python Developer to develop reliable backend applications.",
+      "requirements": [
+        "2+ years of Python experience",
+        "Django or Flask knowledge",
+        "REST API experience"
+      ],
+      "skills": [
+        "Python",
+        "Django",
+        "Flask",
+        "SQL",
+        "REST API"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-07"
+    },
+    {
+      "id": "7",
+      "title": "Frontend Developer",
+      "company": "Accenture",
+      "location": "Chennai",
+      "salaryMin": 600000,
+      "salaryMax": 1000000,
+      "jobType": "Full Time",
+      "description": "Join our frontend team to build modern and responsive web applications.",
+      "requirements": [
+        "2+ years of frontend experience",
+        "React or Angular experience",
+        "Responsive design knowledge"
+      ],
+      "skills": [
+        "React",
+        "JavaScript",
+        "TypeScript",
+        "HTML",
+        "CSS"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-06"
+    },
+    {
+      "id": "8",
+      "title": "Backend Java Developer",
+      "company": "Cognizant",
+      "location": "Pune",
+      "salaryMin": 750000,
+      "salaryMax": 1300000,
+      "jobType": "Full Time",
+      "description": "Looking for a Java Developer to develop backend services using Spring Boot.",
+      "requirements": [
+        "3+ years of Java experience",
+        "Spring Boot knowledge",
+        "SQL knowledge"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "Hibernate",
+        "SQL",
+        "REST API"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-05"
+    },
+    {
+      "id": "9",
+      "title": "React Intern",
+      "company": "Startup Hub",
+      "location": "Bangalore",
+      "salaryMin": 150000,
+      "salaryMax": 250000,
+      "jobType": "Internship",
+      "description": "We are looking for a React intern who wants to gain practical frontend development experience.",
+      "requirements": [
+        "Basic React knowledge",
+        "JavaScript fundamentals",
+        "HTML and CSS knowledge"
+      ],
+      "skills": [
+        "React",
+        "JavaScript",
+        "HTML",
+        "CSS"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-04"
+    },
+    {
+      "id": "10",
+      "title": "UI UX Designer",
+      "company": "Design Studio",
+      "location": "Delhi",
+      "salaryMin": 450000,
+      "salaryMax": 800000,
+      "jobType": "Full Time",
+      "description": "Looking for a creative UI UX Designer to design modern and user-friendly applications.",
+      "requirements": [
+        "2+ years of UI UX experience",
+        "Figma knowledge",
+        "Strong design principles"
+      ],
+      "skills": [
+        "Figma",
+        "UI Design",
+        "UX Design",
+        "Wireframing",
+        "Prototyping"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-03"
+    },
+    {
+      "id": "11",
+      "title": "DevOps Engineer",
+      "company": "Cloud Systems",
+      "location": "Bangalore",
+      "salaryMin": 900000,
+      "salaryMax": 1600000,
+      "jobType": "Full Time",
+      "description": "We are looking for a DevOps Engineer to manage CI/CD pipelines and cloud infrastructure.",
+      "requirements": [
+        "3+ years of DevOps experience",
+        "AWS knowledge",
+        "Docker and CI/CD experience"
+      ],
+      "skills": [
+        "AWS",
+        "Docker",
+        "Jenkins",
+        "Kubernetes",
+        "Linux"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-02"
+    },
+    {
+      "id": "12",
+      "title": "Software Engineer",
+      "company": "Microsoft Partner",
+      "location": "Hyderabad",
+      "salaryMin": 1000000,
+      "salaryMax": 1800000,
+      "jobType": "Full Time",
+      "description": "Software Engineer position focused on building scalable enterprise software solutions.",
+      "requirements": [
+        "3+ years of software development experience",
+        "Strong programming skills",
+        "Problem solving skills"
+      ],
+      "skills": [
+        "Java",
+        "React",
+        "SQL",
+        "Git",
+        "REST API"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-08-01"
+    },
+    {
+      "id": "13",
+      "title": "React Developer",
+      "company": "Web Solutions",
+      "location": "Pune",
+      "salaryMin": 650000,
+      "salaryMax": 1100000,
+      "jobType": "Contract",
+      "description": "Contract React Developer required to work on modern frontend applications.",
+      "requirements": [
+        "2+ years of React experience",
+        "TypeScript knowledge",
+        "REST API knowledge"
+      ],
+      "skills": [
+        "React",
+        "TypeScript",
+        "JavaScript",
+        "Axios",
+        "REST API"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-07-30"
+    },
+    {
+      "id": "14",
+      "title": "Java Developer",
+      "company": "Enterprise Tech",
+      "location": "Chennai",
+      "salaryMin": 700000,
+      "salaryMax": 1250000,
+      "jobType": "Part Time",
+      "description": "Java Developer required to work on enterprise backend applications and APIs.",
+      "requirements": [
+        "2+ years of Java experience",
+        "Spring Boot knowledge",
+        "Database knowledge"
+      ],
+      "skills": [
+        "Java",
+        "Spring Boot",
+        "JPA",
+        "Hibernate",
+        "SQL"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-07-29"
+    },
+    {
+      "id": "15",
+      "title": "Full Stack Developer",
+      "company": "Digital Works",
+      "location": "Delhi",
+      "salaryMin": 800000,
+      "salaryMax": 1500000,
+      "jobType": "Full Time",
+      "description": "Full Stack Developer needed to develop modern web applications using frontend and backend technologies.",
+      "requirements": [
+        "3+ years of full stack experience",
+        "React knowledge",
+        "Backend API development experience"
+      ],
+      "skills": [
+        "React",
+        "Node.js",
+        "JavaScript",
+        "SQL",
+        "REST API"
+      ],
+      "hrId": "2",
+      "status": "Open",
+      "postedDate": "2026-07-28"
+    }
+  ],
+  "applications": [
+    {
+      "jobId": "2",
+      "candidateId": "1",
+      "appliedDate": "2026-08-14",
+      "status": "Shortlisted",
+      "id": 1
+    },
+    {
+      "jobId": "3",
+      "candidateId": "1",
+      "appliedDate": "2026-08-14",
+      "status": "Applied",
+      "id": 2
+    },
+    {
+      "jobId": "6",
+      "candidateId": "1",
+      "appliedDate": "2026-08-14",
+      "status": "Applied",
+      "id": 3
+    },
+    {
+      "jobId": "10",
+      "candidateId": "cV9vXD9",
+      "appliedDate": "2026-08-14",
+      "status": "Applied",
+      "id": 4
+    },
+    {
+      "jobId": "14",
+      "candidateId": "cV9vXD9",
+      "appliedDate": "2026-08-14",
+      "status": "Applied",
+      "id": 5
+    }
+  ],
+  "savedJobs": [
+    {
+      "jobId": "2",
+      "candidateId": "1",
+      "savedDate": "2026-08-14",
+      "id": 1
+    },
+    {
+      "jobId": "3",
+      "candidateId": "1",
+      "savedDate": "2026-08-14",
+      "id": 2
+    },
+    {
+      "jobId": "6",
+      "candidateId": "1",
+      "savedDate": "2026-08-14",
+      "id": 3
+    },
+    {
+      "jobId": "10",
+      "candidateId": "cV9vXD9",
+      "savedDate": "2026-08-14",
+      "id": 4
+    },
+    {
+      "jobId": "14",
+      "candidateId": "cV9vXD9",
+      "savedDate": "2026-08-14",
+      "id": 5
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
